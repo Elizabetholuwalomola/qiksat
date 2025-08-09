@@ -1,0 +1,750 @@
+<body>
+  <div class="container">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Generated Page</title>
+  <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>QikSat - Satellite Internet for Africa</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Raleway:wght@500&family=Roboto:wght@400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="global.css">
+  <style id="sections-styles">
+/* CSS for section section:header */
+.site-header {
+    background-color: var(--color-background-medium);
+    padding: 16px 0;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+  }
+  .header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .logo img {
+    width: 84px;
+    height: 44px;
+  }
+  .main-nav {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+  }
+  .nav-links {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .nav-links a {
+    font-size: 16px;
+    font-weight: 400;
+    transition: color 0.3s;
+  }
+  .nav-links a:hover {
+    color: var(--color-primary);
+  }
+  .contact-btn {
+    background-color: var(--color-primary);
+    border: 1px solid var(--color-primary-dark);
+    padding: 8px 20px;
+    border-radius: 100px;
+    font-size: 16px;
+    font-weight: 500;
+    transition: background-color 0.3s;
+  }
+  .contact-btn:hover {
+    background-color: var(--color-primary-dark);
+  }
+  .mobile-nav-toggle {
+      display: none;
+      background: none;
+      border: none;
+      cursor: pointer;
+      padding: 0;
+  }
+  .mobile-nav-toggle span {
+      display: block;
+      width: 25px;
+      height: 3px;
+      background-color: var(--color-text-light);
+      margin: 5px 0;
+      transition: all 0.3s;
+  }
+
+  @media (max-width: 991px) {
+    .main-nav {
+      display: none; /* Hide nav on mobile, would need JS to toggle */
+    }
+    .mobile-nav-toggle {
+      display: block;
+    }
+  }
+
+/* CSS for section section:hero */
+.hero-section {
+    background-color: var(--color-background-medium);
+    text-align: center;
+    padding-bottom: 0; /* Remove bottom padding to let marquee touch the edge */
+  }
+  .hero-content {
+    max-width: 768px;
+    margin: 0 auto 80px;
+  }
+  .hero-content h1 {
+    font-family: var(--font-family-heading);
+    font-weight: 500;
+    font-size: 72px;
+    line-height: 1.2;
+    letter-spacing: -0.72px;
+    margin: 0 0 24px;
+  }
+  .hero-content p {
+    font-size: 18px;
+    line-height: 1.5;
+    margin: 0;
+  }
+  .marquee-container {
+    width: 100%;
+    padding-bottom: 112px;
+  }
+  .marquee-row {
+    display: flex;
+    gap: 14px;
+    width: fit-content;
+  }
+  .marquee-row-1 {
+    animation: marquee 60s linear infinite;
+  }
+  .marquee-row-2 {
+    margin-top: 14px;
+    animation: marquee-reverse 60s linear infinite;
+  }
+  .marquee-row img {
+    width: 416px;
+    height: 340px;
+    object-fit: cover;
+    border-radius: 8px;
+  }
+  @keyframes marquee {
+    from { transform: translateX(0%); }
+    to { transform: translateX(-50%); }
+  }
+  @keyframes marquee-reverse {
+    from { transform: translateX(-50%); }
+    to { transform: translateX(0%); }
+  }
+  @media (max-width: 991px) {
+    .hero-content h1 {
+      font-size: 52px;
+    }
+  }
+  @media (max-width: 767px) {
+    .hero-content h1 {
+      font-size: 44px;
+    }
+    .hero-content p {
+      font-size: 16px;
+    }
+    .marquee-row img {
+      width: 300px;
+      height: 245px;
+    }
+  }
+
+/* CSS for section section:the-gap */
+#the-gap {
+    background-color: var(--color-background-dark);
+  }
+  .gap-content {
+    max-width: 600px;
+  }
+  .gap-content h2 {
+    font-family: var(--font-family-heading);
+    font-weight: 500;
+    font-size: 44px;
+    line-height: 1.2;
+    letter-spacing: -0.44px;
+    margin: 0 0 24px;
+  }
+  .gap-content p {
+    font-size: 18px;
+    line-height: 1.5;
+    margin: 0;
+  }
+  .gap-image img {
+    border-radius: 8px;
+  }
+  @media (max-width: 991px) {
+    .gap-content {
+      max-width: 100%;
+    }
+    .gap-content h2 {
+      font-size: 36px;
+    }
+  }
+
+/* CSS for section section:solution */
+#solution {
+    background-color: var(--color-background-dark);
+  }
+  .solution-content h2 {
+    font-family: var(--font-family-heading);
+    font-weight: 500;
+    font-size: 44px;
+    line-height: 1.2;
+    letter-spacing: -0.44px;
+    margin: 0 0 24px;
+  }
+  .solution-content p {
+    font-size: 18px;
+    line-height: 1.5;
+    margin: 0 0 32px;
+  }
+  .solution-image img {
+    border-radius: 8px;
+  }
+  .solution-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+  .solution-list li {
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+    font-size: 16px;
+    line-height: 1.5;
+  }
+  .solution-list img {
+    width: 24px;
+    height: 24px;
+    flex-shrink: 0;
+    margin-top: 2px;
+  }
+  @media (max-width: 991px) {
+    .solution-layout {
+      grid-template-columns: 1fr;
+    }
+    .solution-image {
+      order: -1; /* Move image to top on mobile */
+    }
+    .solution-content h2 {
+      font-size: 36px;
+    }
+  }
+
+/* CSS for section section:why-now */
+#why-now {
+    background-color: var(--color-background-dark);
+  }
+  .why-now-title {
+    font-family: var(--font-family-heading);
+    font-weight: 500;
+    font-size: 52px;
+    line-height: 1.2;
+    letter-spacing: -0.52px;
+    text-align: center;
+    margin: 0 0 80px;
+  }
+  .why-now-layout {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 80px; /* Adjusted from 124px for better balance */
+    align-items: flex-start;
+  }
+  .tabs-container {
+    display: flex;
+    flex-direction: column;
+  }
+  .tab-item {
+    padding: 24px 32px;
+    border-left: 1px solid transparent;
+  }
+  .tab-item.active {
+    border-left-color: var(--color-text-light);
+  }
+  .tab-item h3 {
+    font-family: var(--font-family-heading);
+    font-weight: 500;
+    font-size: 36px;
+    line-height: 1.3;
+    letter-spacing: -0.36px;
+    margin: 0 0 16px;
+  }
+  .tab-item p {
+    font-family: var(--font-family-alt);
+    font-size: 16px;
+    line-height: 1.5;
+    margin: 0;
+  }
+  @media (max-width: 991px) {
+    .why-now-layout {
+      grid-template-columns: 1fr;
+      gap: 60px;
+    }
+    .why-now-title {
+      font-size: 44px;
+      margin-bottom: 60px;
+    }
+    .tab-item h3 {
+      font-size: 28px;
+    }
+  }
+
+/* CSS for section section:advantage */
+#advantage {
+    background-color: var(--color-background-dark);
+  }
+  .advantage-header {
+    max-width: 768px;
+    margin-bottom: 80px;
+  }
+  .advantage-header h2 {
+    font-family: var(--font-family-heading);
+    font-weight: 500;
+    font-size: 52px;
+    line-height: 1.2;
+    letter-spacing: -0.52px;
+    margin: 0 0 24px;
+  }
+  .advantage-header p {
+    font-size: 18px;
+    line-height: 1.5;
+    margin: 0;
+  }
+  .advantage-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 48px;
+  }
+  .advantage-card {
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+  }
+  .advantage-card img {
+    border-radius: 8px;
+    aspect-ratio: 395 / 240;
+    object-fit: cover;
+  }
+  .advantage-card-content {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+  }
+  .advantage-card h3 {
+    font-family: var(--font-family-heading);
+    font-weight: 500;
+    font-size: 36px;
+    line-height: 1.3;
+    letter-spacing: -0.36px;
+    margin: 0;
+  }
+  .advantage-card p {
+    font-size: 16px;
+    line-height: 1.5;
+    margin: 0;
+  }
+  @media (max-width: 991px) {
+    .advantage-grid {
+      grid-template-columns: 1fr;
+      gap: 60px;
+    }
+    .advantage-header h2 {
+      font-size: 44px;
+    }
+    .advantage-card h3 {
+      font-size: 28px;
+    }
+  }
+
+/* CSS for section section:contact */
+#contact {
+    background-color: var(--color-background-dark);
+  }
+  .contact-container {
+    display: flex;
+    flex-direction: column;
+    gap: 80px;
+  }
+  .contact-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 80px;
+  }
+  .contact-header h2 {
+    font-family: var(--font-family-heading);
+    font-weight: 500;
+    font-size: 52px;
+    line-height: 1.2;
+    letter-spacing: -0.52px;
+    margin: 0 0 24px;
+  }
+  .contact-header p {
+    font-size: 18px;
+    line-height: 1.5;
+    margin: 0;
+  }
+  .contact-details {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    padding-top: 8px;
+  }
+  .contact-item {
+    display: flex;
+    gap: 16px;
+    align-items: flex-start;
+  }
+  .contact-item img {
+    width: 24px;
+    height: 24px;
+    flex-shrink: 0;
+  }
+  .contact-info {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  .contact-info h3 {
+    font-family: var(--font-family-heading);
+    font-weight: 500;
+    font-size: 22px;
+    line-height: 1.4;
+    letter-spacing: -0.22px;
+    margin: 0;
+  }
+  .contact-info p, .contact-info a {
+    font-size: 16px;
+    line-height: 1.5;
+    margin: 0;
+  }
+  .contact-info a {
+    text-decoration: underline;
+  }
+  .contact-map-image img {
+    border-radius: 8px;
+  }
+  @media (max-width: 991px) {
+    .contact-content {
+      grid-template-columns: 1fr;
+      gap: 60px;
+    }
+    .contact-header h2 {
+      font-size: 44px;
+    }
+  }
+
+/* CSS for section section:footer */
+.site-footer {
+    background-color: var(--color-background-dark);
+    padding: 80px 0 32px;
+  }
+  .footer-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 32px;
+  }
+  .footer-top {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 32px;
+    margin-bottom: 32px;
+  }
+  .footer-logo img {
+    width: 84px;
+  }
+  .footer-nav ul {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 24px 32px;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+  .footer-nav a {
+    font-size: 14px;
+    font-weight: 600;
+  }
+  .footer-divider {
+    width: 100%;
+    border: none;
+    height: 1px;
+    background-color: rgba(255, 255, 255, 0.2);
+  }
+  .footer-bottom {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    font-size: 14px;
+    font-weight: 400;
+  }
+  .footer-bottom p {
+    margin: 0;
+  }
+  .footer-legal-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+  }
+  @media (max-width: 767px) {
+    .footer-bottom {
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+    }
+    .footer-legal-links {
+      justify-content: center;
+    }
+  }
+  </style>
+  <script src="global.js" defer></script>
+</head>
+<body>
+<header id="header" class="site-header">
+  <div class="container header-container">
+    <a href="#" class="logo">
+      <img src="images/7bc9333259d28112bb3a04bd69217cd9105c400c.png" alt="Company Logo">
+    </a>
+    <nav class="main-nav">
+      <ul class="nav-links">
+        <li><a href="#">Home</a></li>
+        <li><a href="#the-gap">The Gap</a></li>
+        <li><a href="#solution">Our Solution</a></li>
+        <li><a href="#why-now">Why Now</a></li>
+        <li><a href="#advantage">Advantage</a></li>
+      </ul>
+      <a href="#contact" class="contact-btn">Contact US</a>
+    </nav>
+    <button class="mobile-nav-toggle" aria-label="Toggle navigation">
+        <span></span>
+        <span></span>
+        <span></span>
+    </button>
+  </div>
+</header>
+<section id="hero" class="section hero-section">
+  <div class="container">
+    <div class="hero-content">
+      <h1>Satellite Internet.<br>Built for Africa.</h1>
+      <p>Over 600 million Africans still live without reliable, affordable internet. Fiber rollouts take years. Mobile data is overpriced and fails when it matters most. QikSat is building the infrastructure to change that.</p>
+    </div>
+  </div>
+  <div class="marquee-container">
+    <div class="marquee-row marquee-row-1">
+      <img src="images/0757c27159d2e5d691e067b2e2b9c5c6b26cea30.png" alt="African community life">
+      <img src="images/5b6962c57218609f2b5c90b757218817c9e664cc.png" alt="People gathering">
+      <img src="images/993cbfa0c2df67b6b9b4aa4c69f16fba6b5fe5dc.png" alt="Woman with laptop outdoors">
+      <img src="images/2a49e25a8f97c06e19812bbe70fb92b47d6f0a5d.png" alt="Man presenting to an audience">
+      <img src="images/d67ff7295e326a31ec0857a4c813fc9d729b19a5.png" alt="Man with headphones">
+      <img src="images/34e85a23ec010e6e5b0ca5f1058a40a67a94ad50.png" alt="People at a restaurant">
+      <img src="images/168710da42eed2c59544a1ccb6b37ecaf443f6da.png" alt="Couple dining">
+      <!-- Duplicate for seamless loop -->
+      <img src="images/0757c27159d2e5d691e067b2e2b9c5c6b26cea30.png" alt="African community life">
+      <img src="images/5b6962c57218609f2b5c90b757218817c9e664cc.png" alt="People gathering">
+      <img src="images/993cbfa0c2df67b6b9b4aa4c69f16fba6b5fe5dc.png" alt="Woman with laptop outdoors">
+      <img src="images/2a49e25a8f97c06e19812bbe70fb92b47d6f0a5d.png" alt="Man presenting to an audience">
+      <img src="images/d67ff7295e326a31ec0857a4c813fc9d729b19a5.png" alt="Man with headphones">
+      <img src="images/34e85a23ec010e6e5b0ca5f1058a40a67a94ad50.png" alt="People at a restaurant">
+      <img src="images/168710da42eed2c59544a1ccb6b37ecaf443f6da.png" alt="Couple dining">
+    </div>
+    <div class="marquee-row marquee-row-2">
+      <img src="images/62ab6139d7d87df7bcbec1bd8f1bde8d68528e00.png" alt="Business professionals">
+      <img src="images/e26e95ea9b50334f01c5f0349387a6f299f83458.png" alt="Students in a classroom">
+      <img src="images/26e089fe4043e02cda9f1e90feb00af05ae4aecd.png" alt="Woman walking in a city">
+      <img src="images/bf0d109e68f8fc3225334630feb1f914ef56b6f8.png" alt="Man working on audio equipment">
+      <img src="images/0b941914fc199c2664fd1d13b7456afda704eabc.png" alt="People enjoying an outdoor gathering">
+      <img src="images/b2a06550bb2ff118ea5af67dd756c403a9de02e8.png" alt="Woman looking thoughtfully">
+      <img src="images/9a7c439a1ff88b718cb9b638ecca6c868a202d84.png" alt="Team of entrepreneurs">
+      <!-- Duplicate for seamless loop -->
+      <img src="images/62ab6139d7d87df7bcbec1bd8f1bde8d68528e00.png" alt="Business professionals">
+      <img src="images/e26e95ea9b50334f01c5f0349387a6f299f83458.png" alt="Students in a classroom">
+      <img src="images/26e089fe4043e02cda9f1e90feb00af05ae4aecd.png" alt="Woman walking in a city">
+      <img src="images/bf0d109e68f8fc3225334630feb1f914ef56b6f8.png" alt="Man working on audio equipment">
+      <img src="images/0b941914fc199c2664fd1d13b7456afda704eabc.png" alt="People enjoying an outdoor gathering">
+      <img src="images/b2a06550bb2ff118ea5af67dd756c403a9de02e8.png" alt="Woman looking thoughtfully">
+      <img src="images/9a7c439a1ff88b718cb9b638ecca6c868a202d84.png" alt="Team of entrepreneurs">
+    </div>
+  </div>
+</section>
+<section id="the-gap" class="section">
+  <div class="container">
+    <div class="grid-2-col">
+      <div class="gap-content">
+        <h2>The Connectivity Gap</h2>
+        <p>The continent’s growth, education, and innovation are held back by infrastructure never designed for our realities. Without fast, reliable internet, opportunities vanish before they begin.</p>
+      </div>
+      <div class="gap-image">
+        <img src="images/8e7b36b1aa8bf8444162a0904e74b95d54db4b03.png" alt="Abstract representation of a digital tunnel">
+      </div>
+    </div>
+  </div>
+</section>
+<section id="solution" class="section">
+  <div class="container">
+    <div class="grid-2-col solution-layout">
+      <div class="solution-image">
+        <img src="images/b2026fca5912a578386e39f9099657a63eb42ecf.png" alt="Satellite dish in a rural African setting">
+      </div>
+      <div class="solution-content">
+        <h2>Infrastructure Made for Us, Not Borrowed</h2>
+        <p>QikSat is developing Africa’s own satellite internet backbone, created for the way we live, work, and build.</p>
+        <ul class="solution-list">
+          <li>
+            <img src="images/9208_64160.svg" alt="Checkmark icon">
+            <span>Resilient anywhere, from bustling cities to remote farms</span>
+          </li>
+          <li>
+            <img src="images/9208_64164.svg" alt="Checkmark icon">
+            <span>Independent from foreign choke points that slow or block access</span>
+          </li>
+          <li>
+            <img src="images/9208_64168.svg" alt="Checkmark icon">
+            <span>Built to scale for hundreds of millions, without waiting on ground cables</span>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+<section id="why-now" class="section">
+  <div class="container">
+    <h2 class="why-now-title">Why Now</h2>
+    <div class="why-now-layout">
+      <div class="why-now-image">
+        <img src="images/6e1ff53cce08119730b27bdfb1e5fdb0e81eaade.png" alt="Stylized glowing map of Africa">
+      </div>
+      <div class="tabs-container">
+        <div class="tab-item active">
+          <h3>Fast-growing demand</h3>
+          <p>Africa’s digital economy is booming, but over 600 million people remain offline. The gap between potential and reality widens every day.</p>
+        </div>
+        <div class="tab-item">
+          <h3>Infrastructure delays</h3>
+          <p>Fiber rollouts can take years, and mobile networks struggle with cost, congestion, and reliability. The continent needs a solution that works now, not later.</p>
+        </div>
+        <div class="tab-item">
+          <h3>A moment for ownership</h3>
+          <p>By building Africa’s own satellite internet backbone, QikSat ensures that connectivity is resilient, locally controlled, and built for our realities.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<section id="advantage" class="section">
+  <div class="container">
+    <div class="advantage-header">
+      <h2>The QikSat Advantage (Planned)</h2>
+      <p>Experience the future of internet access with QikSat’s upcoming satellite network. Designed for Africa from the ground up, our solutions will deliver speed, reliability, and accessibility for every community.</p>
+    </div>
+    <div class="advantage-grid">
+      <div class="advantage-card">
+        <img src="images/846201ffc08466316e9cd2f7a221d5fbb955e3c1.png" alt="Satellite view of Earth">
+        <div class="advantage-card-content">
+          <h3>Planned satellite coverage designed for the entire continent</h3>
+          <p>From dense urban centers to the most remote villages, QikSat’s network is being built to ensure no location is left offline.</p>
+        </div>
+      </div>
+      <div class="advantage-card">
+        <img src="images/35c41a072e5b9579025e4860df67281a0f9a9020.png" alt="Person making a payment with a card">
+        <div class="advantage-card-content">
+          <h3>Planned pay-as-you-go access</h3>
+          <p>Flexible, affordable plans that work like mobile airtime, no long-term contracts, no barriers to getting online.</p>
+        </div>
+      </div>
+      <div class="advantage-card">
+        <img src="images/fd1b1b3de90cb333677ca87355cd31e24c9bed86.png" alt="Business people having a meeting">
+        <div class="advantage-card-content">
+          <h3>Local-first support model</h3>
+          <p>Partnering with local teams, hubs, and entrepreneurs to keep service accessible, responsive, and rooted in the communities we serve.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<section id="contact" class="section">
+  <div class="container contact-container">
+    <div class="contact-content">
+      <div class="contact-header">
+        <h2>Get in Touch</h2>
+        <p>We’re here to answer your questions and support your journey to connectivity.</p>
+      </div>
+      <div class="contact-details">
+        <div class="contact-item">
+          <img src="images/9208_64231.svg" alt="Email icon">
+          <div class="contact-info">
+            <h3>Email</h3>
+            <a href="mailto:info@qiksat.com">info@qiksat.com</a>
+          </div>
+        </div>
+        <div class="contact-item">
+          <img src="images/9208_64236.svg" alt="Phone icon">
+          <div class="contact-info">
+            <h3>Let’s Talk</h3>
+            <p>We’re happy to discuss collaborations, co-investment, or new ideas, just drop a line.</p>
+          </div>
+        </div>
+        <div class="contact-item">
+          <img src="images/9208_64241.svg" alt="Location icon">
+          <div class="contact-info">
+            <h3>Where We Build</h3>
+            <p>Based in California. Building globally.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="contact-map-image">
+      <img src="images/2597f4dbf08ab27aade51a141b4b430cb7c88b2b.png" alt="Satellites orbiting the Earth">
+    </div>
+  </div>
+</section>
+<footer class="site-footer">
+  <div class="container footer-container">
+    <div class="footer-top">
+      <a href="#" class="footer-logo">
+        <img src="images/7bc9333259d28112bb3a04bd69217cd9105c400c.png" alt="QikSat Logo">
+      </a>
+      <nav class="footer-nav">
+        <ul>
+          <li><a href="#">Home</a></li>
+          <li><a href="#the-gap">The Gap</a></li>
+          <li><a href="#solution">Our Solution</a></li>
+          <li><a href="#why-now">Why Now</a></li>
+          <li><a href="#advantage">Advantage</a></li>
+          <li><a href="#contact">Contact Us</a></li>
+        </ul>
+      </nav>
+    </div>
+    <hr class="footer-divider">
+    <div class="footer-bottom">
+      <p>© 2025 QikSat. All rights reserved.</p>
+      <div class="footer-legal-links">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+        <a href="#">Cookies Settings</a>
+      </div>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
+  </div>
+</body>
